@@ -27,12 +27,6 @@ I am a performance-driven **Front-End Developer** who thrives at the intersectio
 
 Beyond frontend logic, I have a deep-rooted passion for **Machine Learning** and AI. I constantly explore how modern AI tools can be leveraged to write better code, automate workflows, and create smarter applications.
 
-### ⚡ Current Focus & Activities
-- 🔭 **Architecting:** Deep-diving into advanced **React patterns** and state management.
-- 🌱 **Evolving:** Transitioning my codebase logic to strict **TypeScript** to ensure type safety.
-- 📝 **Documenting:** Actively writing technical deep-dives and engineering articles on Medium to share knowledge and build in public.
-- 💬 **Ask me about:** Clean code principles, modern JS, and integrating AI into development workflows.
-
 > *"Whether you think you can do it or you think you can't, you're right." — Henry Ford*
 
 <br/>
