@@ -170,33 +170,40 @@ Alongside frontend engineering, I build full-stack web products with modern data
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,styledcomponents,html,css,sass&theme=dark&perline=10"
+      srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,bootstrap,styledcomponents,html,css,sass,less,wordpress&theme=dark&perline=7"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,styledcomponents,html,css,sass&theme=light&perline=10"
+      srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,bootstrap,styledcomponents,html,css,sass,less,wordpress&theme=light&perline=7"
     />
     <img
-      src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,styledcomponents,html,css,sass&theme=dark&perline=10"
+      src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,bootstrap,styledcomponents,html,css,sass,less,wordpress&theme=dark&perline=7"
       alt="Frontend and UI Technologies"
     />
   </picture>
 
   <br /><br />
 
-  <p><strong>Backend, Data &amp; Developer Tooling</strong></p>
+  <img
+    src="https://img.shields.io/badge/React_Router-0A191E?style=for-the-badge&logo=reactrouter&logoColor=F44250"
+    alt="React Router"
+  />
+
+  <br /><br />
+
+  <p><strong>Backend, Databases &amp; Developer Tooling</strong></p>
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://skillicons.dev/icons?i=nodejs,prisma,supabase,postgres,sqlite,py,vite,git,github,vercel,vscode,figma,postman,linux&theme=dark&perline=7"
+      srcset="https://skillicons.dev/icons?i=py,nodejs,prisma,supabase,postgres,mysql,sqlite,git,github,vite,vercel,vscode,webstorm,figma,postman,linux&theme=dark&perline=8"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://skillicons.dev/icons?i=nodejs,prisma,supabase,postgres,sqlite,py,vite,git,github,vercel,vscode,figma,postman,linux&theme=light&perline=7"
+      srcset="https://skillicons.dev/icons?i=py,nodejs,prisma,supabase,postgres,mysql,sqlite,git,github,vite,vercel,vscode,webstorm,figma,postman,linux&theme=light&perline=8"
     />
     <img
-      src="https://skillicons.dev/icons?i=nodejs,prisma,supabase,postgres,sqlite,py,vite,git,github,vercel,vscode,figma,postman,linux&theme=dark&perline=7"
-      alt="Backend, Data, and Developer Tooling"
+      src="https://skillicons.dev/icons?i=py,nodejs,prisma,supabase,postgres,mysql,sqlite,git,github,vite,vercel,vscode,webstorm,figma,postman,linux&theme=dark&perline=8"
+      alt="Backend, Databases, and Developer Tooling"
     />
   </picture>
 </div>
