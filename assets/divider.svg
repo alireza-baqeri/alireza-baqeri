@@ -1,0 +1,23 @@
+<svg width="800" height="20" viewBox="0 0 800 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineLeft" x1="40" y1="10" x2="372" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#136F7D" stop-opacity="0" />
+      <stop offset="55%" stop-color="#1D8A96" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#C89B54" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="lineRight" x1="760" y1="10" x2="428" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#136F7D" stop-opacity="0" />
+      <stop offset="55%" stop-color="#1D8A96" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#C89B54" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+
+  <line x1="40" y1="10" x2="372" y2="10" stroke="url(#lineLeft)" stroke-width="1.2" stroke-linecap="round" />
+  <line x1="428" y1="10" x2="760" y2="10" stroke="url(#lineRight)" stroke-width="1.2" stroke-linecap="round" />
+
+  <circle cx="381" cy="10" r="1.6" fill="#C89B54" />
+  <circle cx="419" cy="10" r="1.6" fill="#C89B54" />
+
+  <path d="M400 2.5L407.5 10L400 17.5L392.5 10L400 2.5Z" stroke="#C89B54" stroke-width="1.2" fill="#0E5A67" fill-opacity="0.15" />
+  <path d="M400 6L404 10L400 14L396 10L400 6Z" fill="#D96B52" />
+</svg>
