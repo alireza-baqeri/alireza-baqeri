@@ -21,9 +21,7 @@
     <a href="https://www.linkedin.com/in/alireza-baqeri" target="_blank" rel="noopener noreferrer">
       <img src="https://img.shields.io/badge/LinkedIn-alireza--baqeri-181816?style=flat-square" alt="LinkedIn" />
     </a>
-    <a href="mailto:alirzabgh@gmail.com">
-      <img src="https://img.shields.io/badge/Email-alirzabgh%40gmail.com-181816?style=flat-square" alt="Email" />
-    </a>
+    
   </p>
 </div>
 
